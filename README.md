@@ -22,3 +22,19 @@ Made the active command palette row easier to see with a theme-aware inset ring 
 [All my pull requests at pingdotgg →](https://github.com/search?q=org%3Apingdotgg+author%3AMartin-e60+is%3Apr&type=pullrequests)
 
 </details>
+
+<details open>
+<summary><strong>jannskiee</strong> · 1 pull request</summary>
+
+### [Floe](https://github.com/jannskiee/floe)
+
+**[FAQ accessibility #799](https://github.com/jannskiee/floe/pull/799)**
+![PR status](https://img.shields.io/github/pulls/detail/state/jannskiee/floe/799?label=PR)
+
+Made FAQ questions navigable as headings for screen readers and linked each button to its answer, preserving the existing appearance.
+
+[Issue #785](https://github.com/jannskiee/floe/issues/785) · React · Accessibility · Playwright tests
+
+[All my pull requests for jannskiee →](https://github.com/search?q=user%3Ajannskiee+author%3AMartin-e60+is%3Apr&type=pullrequests)
+
+</details>
