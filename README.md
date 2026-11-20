@@ -1,3 +1,17 @@
+# Martin Marinov
+
+
+**Software Engineer**\
+Plovdiv, Bulgaria
+
+[Email](mailto:martin.marinov406@gmail.com) | [LinkedIn](https://www.linkedin.com/in/martin-marinov-2677b0381/)
+
+
+## Technical Stack
+
+React · Next.js · TypeScript · JavaScript · HTML · CSS
+
+
 ## Open source contributions
 
 <details open>
