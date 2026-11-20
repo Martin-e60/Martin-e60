@@ -14,7 +14,7 @@ React · Next.js · TypeScript · JavaScript · HTML · CSS
 
 ## Open source contributions
 
-<details open>
+<details>
 <summary><strong>pingdotgg</strong> · 2 pull requests</summary>
 
 ### [T3 Code](https://github.com/pingdotgg/t3code)
@@ -37,7 +37,7 @@ Made the active command palette row easier to see with a theme-aware inset ring 
 
 </details>
 
-<details open>
+<details>
 <summary><strong>jannskiee</strong> · 1 pull request</summary>
 
 ### [Floe](https://github.com/jannskiee/floe)
