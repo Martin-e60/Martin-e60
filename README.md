@@ -38,7 +38,7 @@ Made the active command palette row easier to see with a theme-aware inset ring 
 </details>
 
 <details>
-<summary><strong>jannskiee</strong> · 1 pull request</summary>
+<summary><strong>jannskiee</strong> · 2 pull requests</summary>
 
 ### [Floe](https://github.com/jannskiee/floe)
 
@@ -48,6 +48,13 @@ Made the active command palette row easier to see with a theme-aware inset ring 
 Made FAQ questions navigable as headings for screen readers and linked each button to its answer, preserving the existing appearance.
 
 [Issue #785](https://github.com/jannskiee/floe/issues/785) · React · Accessibility · Playwright tests
+
+**[Desktop drop zone focus #998](https://github.com/jannskiee/floe/pull/998)**
+![PR status](https://img.shields.io/github/pulls/detail/state/jannskiee/floe/998?label=PR)
+
+Moved keyboard focus to Add files or Add a folder after the first pick from the Send tab's drop zone, so focus no longer falls to the page.
+
+[Issue #987](https://github.com/jannskiee/floe/issues/987) · React · Accessibility · Regression tests
 
 [All my pull requests for jannskiee →](https://github.com/search?q=user%3Ajannskiee+author%3AMartin-e60+is%3Apr&type=pullrequests)
 
