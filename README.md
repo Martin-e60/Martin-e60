@@ -38,7 +38,7 @@ Made the active command palette row easier to see with a theme-aware inset ring 
 </details>
 
 <details>
-<summary><strong>Floe</strong> · 2 pull requests</summary>
+<summary><strong>Floe</strong> · 3 pull requests</summary>
 
 ### [Floe](https://github.com/jannskiee/floe)
 
@@ -55,6 +55,13 @@ Made FAQ questions navigable as headings for screen readers and linked each butt
 Moved keyboard focus to Add files or Add a folder after the first pick from the Send tab's drop zone, so focus no longer falls to the page.
 
 [Issue #987](https://github.com/jannskiee/floe/issues/987) · React · Accessibility · Regression tests
+
+**[Connection tooltip Escape #1084](https://github.com/jannskiee/floe/pull/1084)**
+![PR status](https://img.shields.io/github/pulls/detail/state/jannskiee/floe/1084?label=PR)
+
+Made Escape close the Direct/Relay connection tooltip shown by hover or click, while keeping it visible when its Learn more link has focus.
+
+[Issue #1075](https://github.com/jannskiee/floe/issues/1075) · React · Accessibility · Playwright tests
 
 [All my pull requests for jannskiee →](https://github.com/search?q=user%3Ajannskiee+author%3AMartin-e60+is%3Apr&type=pullrequests)
 
