@@ -59,3 +59,19 @@ Moved keyboard focus to Add files or Add a folder after the first pick from the 
 [All my pull requests for jannskiee →](https://github.com/search?q=user%3Ajannskiee+author%3AMartin-e60+is%3Apr&type=pullrequests)
 
 </details>
+
+<details>
+<summary><strong>Open Source Radar</strong> · 1 pull request</summary>
+
+### [Open Source Radar](https://github.com/TanbirRamim/open-source-radar)
+
+**[Localization fallback test #757](https://github.com/TanbirRamim/open-source-radar/pull/757)**
+![PR status](https://img.shields.io/github/pulls/detail/state/TanbirRamim/open-source-radar/757?label=PR)
+
+Added a regression test ensuring a partly translated page stays fully English, including the lines that do have a translation.
+
+[Issue #740](https://github.com/TanbirRamim/open-source-radar/issues/740) · JavaScript · Localization · Regression tests
+
+[All my pull requests for TanbirRamim →](https://github.com/search?q=user%3ATanbirRamim+author%3AMartin-e60+is%3Apr&type=pullrequests)
+
+</details>
